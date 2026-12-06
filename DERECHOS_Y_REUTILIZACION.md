@@ -24,3 +24,5 @@ La traducción se ha elaborado a partir de los textos en inglés de CHAOS;HEAD N
 El repositorio contiene información de uso y documentación, no los CPK completos originales del juego o de CoZ. Las releases incluyen instalador y deltas para las versiones compatibles. Este aviso no sustituye a las condiciones que acompañan a esos binarios y no impide los derechos de terceros.
 
 Si quieres usar aportaciones concretas en un nuevo proyecto, solicita permiso e identifica exactamente los archivos, la procedencia y el destino. En cualquier caso, **atribuir no equivale a obtener una licencia** para copiar obras protegidas.
+
+La consulta y creación de forks dentro de GitHub se rigen por los [términos de GitHub](https://docs.github.com/es/site-policy/github-terms/github-terms-of-service); no constituyen una licencia general de reutilización fuera de los permisos aplicables. La distribución mediante deltas tampoco supone por sí misma autorización de los titulares para explotar una obra derivada; no se afirma disponer de esa autorización.
