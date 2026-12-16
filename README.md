@@ -5,14 +5,14 @@
 # CHAOS;HEAD NOAH — Traducción al español
 
 <p align="center">
-  <img alt="Versión: v1.1.0" src="https://img.shields.io/badge/versión-v1.1.0-blue?style=flat-square">
+  <img alt="Versión: v1.1.0" src="https://img.shields.io/badge/versión-v1.2.0-blue?style=flat-square">
   <img alt="Plataforma: Windows" src="https://img.shields.io/badge/plataforma-Windows-0078D6?style=flat-square">
   <img alt="Edición: Steam" src="https://img.shields.io/badge/edición-Steam-1b2838?style=flat-square">
   <img alt="Committee of Zero: 1.1.3" src="https://img.shields.io/badge/CoZ-1.1.3-6f42c1?style=flat-square">
 </p>
 
 <p align="center">
-  <a href="https://github.com/rubocopter/chaos-head-noah-es/releases/tag/v1.1.0"><strong>Descargar v1.1.0</strong></a>
+  <a href="https://github.com/rubocopter/chaos-head-noah-es/releases/tag/v1.2.0"><strong>Descargar v1.2.0</strong></a>
   ·
   <a href="https://github.com/rubocopter/chaos-head-noah-es/issues/new/choose">Informar de un problema</a>
   ·
@@ -25,36 +25,21 @@
 
 Traducción completa al castellano de **CHAOS;HEAD NOAH** para Steam, revisada editorialmente y preparada para jugar sobre **CHAOS;HEAD NOAH Overhaul Patch 1.1.3** de Committee of Zero.
 
-La versión `v1.1.0` incluye la traducción narrativa completa y añade también **nueve recursos gráficos de interfaz en español**: configuración, biblioteca, música, accesos rápidos, TIPS, álbum, miniaturas del álbum y backlog.
+La versión `v1.2.0` conserva la traducción narrativa y amplía la localización gráfica. Los textos pendientes de composición se documentan en las notas de versión.
 
 ## Instalación rápida
 
-Necesitas:
+Necesitas Windows x64, una copia legítima de CHAOS;HEAD NOAH para Steam y Committee of Zero Overhaul Patch 1.1.3 limpio.
 
-- una copia legítima de **CHAOS;HEAD NOAH para Steam**;
-- **Windows de 64 bits**;
-- **CHAOS;HEAD NOAH Overhaul Patch 1.1.3** de Committee of Zero instalado previamente.
+Descarga el instalador CLI de la [release v1.2.0](https://github.com/rubocopter/chaos-head-noah-es/releases/tag/v1.2.0). Cierra el juego y sigue las instrucciones de aplicación y restauración en [las notas de la versión](docs/releases/v1.2.0.md).
 
-Puedes descargar CoZ desde su [página oficial](https://sonome.dareno.me/projects/chn-patch.html) o desde sus [releases en GitHub](https://github.com/CommitteeOfZero/chn-patch/releases).
+La versión actual requiere una base CoZ limpia. Para actualizar desde una traducción anterior, restaura primero la base usando su instalador y respaldo. Conserva el nuevo respaldo después de instalar.
 
-Después:
+## Novedades
 
-1. Descarga `CHAOS-HEAD-NOAH-ES-Setup.exe` desde la [release v1.1.0](https://github.com/rubocopter/chaos-head-noah-es/releases/tag/v1.1.0).
-2. Ejecuta el instalador.
-3. Comprueba que detecta correctamente el juego y Committee of Zero.
-4. Pulsa **Instalar** y espera a que finalice la verificación.
+La versión 1.2.0 amplía la revisión narrativa, corrige la correspondencia de glifos españoles e incorpora traducciones de portada, menú, aviso de inicio y pantallas gráficas adicionales. La candidata pasó validaciones estáticas y pruebas de restauración aisladas. La prueba en juego de esta versión sigue pendiente.
 
-El instalador detecta automáticamente la carpeta de Steam. También permite actualizar directamente desde la traducción española `v1.0.0`.
-
-> La instalación de `v1.1.0` puede tardar algo más porque debe reconstruir, respaldar y verificar uno de los archivos de recursos de CoZ, de aproximadamente 2,26 GB. Espera a que el instalador termine antes de abrir el juego.
-
-El instalador **no inicia el juego ni el launcher de CoZ al finalizar**. Puedes configurar CoZ como prefieras antes o después de instalar la traducción.
-
-## Qué incluye
-
-El texto completo se revisó teniendo en cuenta el contexto de cada escena, las voces de los personajes, la terminología y el registro. También se validaron la estructura de los guiones, las cursivas, los hablantes y los caracteres necesarios para mostrar correctamente el español.
-
-`v1.1.0` conserva íntegra la traducción narrativa publicada en `v1.0.0` y amplía la localización a elementos gráficos visibles de la interfaz.
+Consulta el [resumen completo de cambios](docs/releases/v1.2.0.md) y el historial de cambios.
 
 ## Capturas de la interfaz
 
@@ -76,7 +61,7 @@ El texto completo se revisó teniendo en cuenta el contexto de cada escena, las 
 
 ## Restaurar los archivos originales
 
-Abre de nuevo el instalador y pulsa **Restaurar original**. El instalador recuperará los archivos compatibles guardados antes de aplicar la traducción y verificará el resultado.
+Ejecuta el comando `restore` con la carpeta de respaldo creada al instalar. Consulta los ejemplos en [las notas de v1.2.0](docs/releases/v1.2.0.md).
 
 ## Compatibilidad y problemas
 
@@ -91,15 +76,9 @@ Si encuentras un problema, abre un [Issue](https://github.com/rubocopter/chaos-h
 No compartas archivos del juego ni del parche y evita publicar rutas que contengan datos personales.
 
 <details>
-<summary><strong>Detalles técnicos y compatibilidad exacta</strong></summary>
+<summary><strong>Detalles técnicos</strong></summary>
 
-El instalador valida una instalación compatible de Committee of Zero 1.1.3 (`intVersion: 8`) mediante los archivos y hashes esperados antes de modificar nada.
-
-La traducción narrativa se aplica sobre `c0mes01.cpk`. Los nueve recursos gráficos de `v1.1.0` se sirven mediante `languagebarrier/c0data.cpk`. Los CPK originales `system_eng.cpk` y `manual_eng.cpk` no se modifican.
-
-La distribución utiliza deltas reconstruidos únicamente sobre una base compatible verificada. No incluye ni redistribuye CPK originales completos del juego o de Committee of Zero.
-
-Al actualizar desde `v1.0.0`, el instalador conserva su copia de seguridad histórica y añade el estado necesario para poder restaurar también los recursos incorporados en `v1.1.0`.
+La versión requiere CoZ 1.1.3 limpio. El instalador comprueba hashes y reconstruye los CPK mediante deltas. Los CPK originales del juego no se redistribuyen. La instalación no inicia el juego ni el launcher de CoZ.
 
 </details>
 

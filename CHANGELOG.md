@@ -1,5 +1,13 @@
 # Historial de cambios
 
+## [v1.2.0] — 2026-12-16
+
+- Revisión narrativa y segunda lectura hasta `schr_177`, con 44 anomalías de fuente documentadas.
+- Traducción de portada, menú y aviso de inicio, y nuevas composiciones gráficas.
+- Corrección de glifos y compatibilidad estructural de los CPK.
+- Instalador CLI con verificación de hashes, respaldo y restauración. Requiere CoZ limpio.
+- Validación estática y restauración aislada verificadas. Consulta [las notas completas](docs/releases/v1.2.0.md).
+
 ## [v1.1.0] — 2026-09-25
 
 - Nueve recursos gráficos de interfaz traducidos al español: configuración, biblioteca, música, accesos rápidos, TIPS, álbum y backlog. La traducción narrativa de `v1.0.0` permanece intacta.
