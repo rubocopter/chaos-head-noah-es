@@ -30,13 +30,13 @@ Necesitas Windows x64, una copia legítima de CHAOS;HEAD NOAH para Steam y [Comm
 
 ### Paquete ZIP de v1.2.1
 
-Si has descargado `CHAOS-HEAD-NOAH-ES-v1.2.1.zip`, comprueba su SHA-256 con `SHA256SUMS.txt` e instala Python 3.12 o posterior. Cierra el juego y el lanzador de CoZ. Extrae todo el ZIP a una carpeta aparte y abre PowerShell allí. Usa una carpeta de respaldo nueva y situada fuera de `languagebarrier`.
+Necesitas [Python 3.12 o posterior para Windows](https://www.python.org/downloads/windows/) con el lanzador `py` y Tkinter.
 
-```powershell
-py -3 .\install.py apply --target "C:\ruta\CHAOS;HEAD NOAH\languagebarrier" --backup "C:\ruta\respaldo-noah-v121"
-```
+1. Descarga `CHAOS-HEAD-NOAH-ES-v1.2.1.zip`, comprueba su SHA-256 con `SHA256SUMS.txt` y extrae todo el ZIP.
+2. Cierra el juego y el lanzador de CoZ. Haz doble clic en **`Instalar.cmd`**.
+3. Comprueba la carpeta que detectó Steam y pulsa **Instalar o actualizar**. Si hace falta, elige otra con **Examinar…**.
 
-El mismo comando sirve para instalar sobre CoZ limpio o actualizar directamente desde v1.0.0 y v1.1.0. Si ya tienes v1.2.0, ya tienes los mismos archivos traducidos.
+El instalador crea el respaldo automáticamente y puede actualizar desde v1.0.0 y v1.1.0. Si ya tienes v1.2.0, ya tienes los mismos archivos traducidos.
 
 ### Instalador CLI de v1.2.0
 
@@ -65,11 +65,7 @@ Si has descargado `CHAOS-HEAD-NOAH-ES-v1.2.0-CLI.exe`, aplícalo sobre CoZ reci�
 
 ## Volver a la instalación anterior
 
-Con el juego y el lanzador de CoZ cerrados, usa el respaldo creado al instalar o actualizar con v1.2.1.
-
-```powershell
-py -3 .\install.py restore --backup "C:\ruta\respaldo-noah-v121"
-```
+Cierra el juego y el lanzador de CoZ, abre `Instalar.cmd` y pulsa **Restaurar…**. Puedes usar el último respaldo de la instalación seleccionada o elegir otro.
 
 Si el respaldo lo creó el CLI de v1.2.0, usa el comando de restauración de [esa versión](docs/releases/v1.2.0.md).
 
@@ -88,7 +84,7 @@ No compartas archivos del juego ni del parche y evita publicar rutas que conteng
 <details>
 <summary><strong>Detalles técnicos</strong></summary>
 
-El instalador v1.2.1 comprueba los hashes de los archivos y reconstruye los CPK a partir de deltas VCDIFF. El ZIP incluye el código fuente del instalador, la receta de compilación y el binario de xdelta3 3.2.0. El `README.md` del ZIP contiene las instrucciones para reproducir la compilación.
+El instalador v1.2.1 comprueba los hashes de los archivos y reconstruye los CPK a partir de deltas VCDIFF. El ZIP incluye el código fuente del instalador, la receta de compilación y el binario de xdelta3 3.2.0. El `README.md` del ZIP incluye las instrucciones de compilación y los comandos de PowerShell.
 
 </details>
 
