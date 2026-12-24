@@ -5,14 +5,13 @@
 # CHAOS;HEAD NOAH — Traducción al español
 
 <p align="center">
-  <img alt="Versión: v1.1.0" src="https://img.shields.io/badge/versión-v1.2.0-blue?style=flat-square">
   <img alt="Plataforma: Windows" src="https://img.shields.io/badge/plataforma-Windows-0078D6?style=flat-square">
   <img alt="Edición: Steam" src="https://img.shields.io/badge/edición-Steam-1b2838?style=flat-square">
   <img alt="Committee of Zero: 1.1.3" src="https://img.shields.io/badge/CoZ-1.1.3-6f42c1?style=flat-square">
 </p>
 
 <p align="center">
-  <a href="https://github.com/rubocopter/chaos-head-noah-es/releases/tag/v1.2.0"><strong>Descargar v1.2.0</strong></a>
+  <a href="https://github.com/rubocopter/chaos-head-noah-es/releases/latest"><strong>Descargar última versión</strong></a>
   ·
   <a href="https://github.com/rubocopter/chaos-head-noah-es/issues/new/choose">Informar de un problema</a>
   ·
@@ -25,21 +24,28 @@
 
 Traducción completa al castellano de **CHAOS;HEAD NOAH** para Steam, revisada editorialmente y preparada para jugar sobre **CHAOS;HEAD NOAH Overhaul Patch 1.1.3** de Committee of Zero.
 
-La versión `v1.2.0` conserva la traducción narrativa y amplía la localización gráfica. Los textos pendientes de composición se documentan en las notas de versión.
+## Instalación y actualización
 
-## Instalación rápida
+Necesitas Windows x64, una copia legítima de CHAOS;HEAD NOAH para Steam y [Committee of Zero Overhaul Patch 1.1.3 para Steam](https://sonome.dareno.me/projects/chn-patch.html).
 
-Necesitas Windows x64, una copia legítima de CHAOS;HEAD NOAH para Steam y Committee of Zero Overhaul Patch 1.1.3 limpio.
+### Paquete ZIP de v1.2.1
 
-Descarga el instalador CLI de la [release v1.2.0](https://github.com/rubocopter/chaos-head-noah-es/releases/tag/v1.2.0). Cierra el juego y sigue las instrucciones de aplicación y restauración en [las notas de la versión](docs/releases/v1.2.0.md).
+Si has descargado `CHAOS-HEAD-NOAH-ES-v1.2.1.zip`, comprueba su SHA-256 con `SHA256SUMS.txt` e instala Python 3.12 o posterior. Cierra el juego y el lanzador de CoZ. Extrae todo el ZIP a una carpeta aparte y abre PowerShell allí. Usa una carpeta de respaldo nueva y situada fuera de `languagebarrier`.
 
-La versión actual requiere una base CoZ limpia. Para actualizar desde una traducción anterior, restaura primero la base usando su instalador y respaldo. Conserva el nuevo respaldo después de instalar.
+```powershell
+py -3 .\install.py apply --target "C:\ruta\CHAOS;HEAD NOAH\languagebarrier" --backup "C:\ruta\respaldo-noah-v121"
+```
+
+El mismo comando sirve para instalar sobre CoZ limpio o actualizar directamente desde v1.0.0 y v1.1.0. Si ya tienes v1.2.0, ya tienes los mismos archivos traducidos.
+
+### Instalador CLI de v1.2.0
+
+Si has descargado `CHAOS-HEAD-NOAH-ES-v1.2.0-CLI.exe`, aplícalo sobre CoZ recién instalado, antes de abrir el juego por primera vez. Las instrucciones de ese ejecutable están en [las notas de v1.2.0](docs/releases/v1.2.0.md).
 
 ## Novedades
 
-La versión 1.2.0 amplía la revisión narrativa, corrige la correspondencia de glifos españoles e incorpora traducciones de portada, menú, aviso de inicio y pantallas gráficas adicionales. La candidata pasó validaciones estáticas y pruebas de restauración aisladas. La prueba en juego de esta versión sigue pendiente.
-
-Consulta el [resumen completo de cambios](docs/releases/v1.2.0.md) y el historial de cambios.
+- **v1.2.1** corrige el rechazo de `fonts/fontData.bin` tras el primer arranque de CoZ Steam 1.1.3. El instalador respalda la caché y CoZ la vuelve a generar al arrancar. Se verificaron la instalación, la actualización y la restauración en copias del juego.
+- **v1.2.0** amplía la revisión narrativa, corrige la correspondencia de glifos españoles e incorpora traducciones de portada, menú, aviso de inicio y otras pantallas. Los textos pendientes de composición están en [las notas de v1.2.0](docs/releases/v1.2.0.md).
 
 ## Capturas de la interfaz
 
@@ -51,23 +57,27 @@ Consulta el [resumen completo de cambios](docs/releases/v1.2.0.md) y el historia
 
 ## Capturas de la traducción
 
-<p align="center"><img src="assets/screenshots/instalador.png" alt="Instalador de la traducción, con juego y parche compatibles detectados" width="700"></p>
-
 <p align="center"><img src="assets/screenshots/grimm-neidhardt.jpg" alt="Conversación de Grimm y Neidhardt en español" width="700"></p>
 
 <p align="center"><img src="assets/screenshots/a-duras-penas.jpg" alt="Escena narrativa: A duras penas logré encontrar algo a lo que agarrarme" width="700"></p>
 
 <p align="center"><img src="assets/screenshots/mystery-girl.jpg" alt="Escena de la fotografía de mystery girl" width="700"></p>
 
-## Restaurar los archivos originales
+## Volver a la instalación anterior
 
-Ejecuta el comando `restore` con la carpeta de respaldo creada al instalar. Consulta los ejemplos en [las notas de v1.2.0](docs/releases/v1.2.0.md).
+Con el juego y el lanzador de CoZ cerrados, usa el respaldo creado al instalar o actualizar con v1.2.1.
+
+```powershell
+py -3 .\install.py restore --backup "C:\ruta\respaldo-noah-v121"
+```
+
+Si el respaldo lo creó el CLI de v1.2.0, usa el comando de restauración de [esa versión](docs/releases/v1.2.0.md).
 
 ## Compatibilidad y problemas
 
-Esta versión está preparada exclusivamente para **CHAOS;HEAD NOAH de Steam + Committee of Zero Overhaul Patch 1.1.3**. Si el instalador detecta otra versión o una base modificada, se detendrá sin sobrescribirla.
+La traducción es compatible con **CHAOS;HEAD NOAH de Steam + Committee of Zero Overhaul Patch 1.1.3**. El instalador comprueba que los archivos correspondan a una base o una versión de origen admitida antes de aplicar cambios.
 
-Si encuentras un problema, abre un [Issue](https://github.com/rubocopter/chaos-head-noah-es/issues/new/choose):
+Si encuentras un problema, abre un [issue en GitHub](https://github.com/rubocopter/chaos-head-noah-es/issues/new/choose) e incluye estos datos según el caso.
 
 - **Instalación:** indica el mensaje mostrado por el instalador y adjunta una captura.
 - **Traducción:** adjunta una captura e indica la escena o el contexto.
@@ -78,7 +88,7 @@ No compartas archivos del juego ni del parche y evita publicar rutas que conteng
 <details>
 <summary><strong>Detalles técnicos</strong></summary>
 
-La versión requiere CoZ 1.1.3 limpio. El instalador comprueba hashes y reconstruye los CPK mediante deltas. Los CPK originales del juego no se redistribuyen. La instalación no inicia el juego ni el launcher de CoZ.
+El instalador v1.2.1 comprueba los hashes de los archivos y reconstruye los CPK a partir de deltas VCDIFF. El ZIP incluye el código fuente del instalador, la receta de compilación y el binario de xdelta3 3.2.0. El `README.md` del ZIP contiene las instrucciones para reproducir la compilación.
 
 </details>
 
@@ -98,4 +108,4 @@ Consulta [derechos, procedencia y permisos](DERECHOS_Y_REUTILIZACION.md) antes d
 
 ## Descargas
 
-El instalador, `SHA256SUMS.txt` y el aviso de licencias de terceros están disponibles en [GitHub Releases](https://github.com/rubocopter/chaos-head-noah-es/releases). Los ejecutables y demás binarios se publican en Releases, no en el historial del repositorio.
+Los paquetes de cada versión, `SHA256SUMS.txt` y los avisos de licencias de terceros se distribuyen en [GitHub Releases](https://github.com/rubocopter/chaos-head-noah-es/releases).
